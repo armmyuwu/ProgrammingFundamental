@@ -1,5 +1,6 @@
 #include <stdio.h>
 int char_string(char *, int);
+
 int main() {
     char str[100];
     int result, i = 0, check = 0, num;
@@ -24,7 +25,6 @@ int main() {
     else {
         printf("Invalid mode\n");
     }
-
     return 0;
 }
 
@@ -32,13 +32,15 @@ int char_string(char *str, int mode) {
     int i, count = 0;
     if (mode == 0) {
         for (i = 0; str[i] != '\0'; i++) {
-            count++;
+            if (str[i] >= 'a' && str[i] <= 'z' || 
+                str[i] >= 'A' && str[i] <= 'Z') {
+                count++;
+            }
         }
     } else if (mode == 1) {
         for (i = 0; str[i] != '\0'; i++) {
-            char c = str[i];
-            if (c == 'a' || c == 'e' || c == 'i' || c == 'o' || c == 'u' ||
-                c == 'A' || c == 'E' || c == 'I' || c == 'O' || c == 'U') {
+            if (str[i] == 'a' || str[i] == 'e' || str[i] == 'i' || str[i] == 'o' || str[i] == 'u' ||
+                str[i] == 'A' || str[i] == 'E' || str[i] == 'I' || str[i] == 'O' || str[i] == 'U') {
                 count++;
             }
         }
