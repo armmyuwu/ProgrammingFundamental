@@ -3,16 +3,16 @@ void primecheck(int);
 int main() {
     int num1, num2, i, valid = 0;
     do {
-    printf("Enter number 1 : ");
-    scanf("%d", &num1);
-    printf("Enter number 2 : ");
-    scanf("%d", &num2);
-    if (num1 > num2) {
-        printf("Invalid input\n");
-    }
-    else {
-        valid = 1;
-    }
+        printf("Enter number 1 : ");
+        scanf("%d", &num1);
+        printf("Enter number 2 : ");
+        scanf("%d", &num2);
+        if (num1 > num2) {
+            printf("Invalid input\n");
+        }
+        else {
+            valid = 1;
+        }
     } while (valid==0);
 
     printf("\nPrime numbers from %d to %d :\n", num1, num2);

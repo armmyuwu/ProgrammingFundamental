@@ -1,6 +1,6 @@
 #include <stdio.h>
 #include <string.h>
-#define N 2
+#define N 1
 int main() {
     int i, search;
     float gpa;

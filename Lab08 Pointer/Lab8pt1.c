@@ -4,7 +4,8 @@ int main() {
     int i, j, found, duplicate;
     char c;
     float num[N], search;
-    float *pt_num = num;
+    float *pt_num;
+    pt_num = num;
 
     for (i = 0; i < N; i++) {
         do {
