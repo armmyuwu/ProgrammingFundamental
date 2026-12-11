@@ -8,13 +8,13 @@ int main() {
     fgets(str, sizeof(str), stdin);
     printf("Enter Mode (0 or 1) : ");
     scanf("%d", &num);
-    while (str[i] != '\0' && check == 0) {
-        if (str[i] == '\n') {
-            str[i] = '\0';
-            check = 1;
-        }
-        i++;
-    }
+    // while (str[i] != '\0' && check == 0) {
+    //     if (str[i] == '\n') {
+    //         str[i] = '\0';
+    //         check = 1;
+    //     }
+    //     i++;
+    // }
     result = char_string(str, num);
     if (num == 0) {
         printf("characters in the string is : %d\n", result);

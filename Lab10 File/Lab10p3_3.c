@@ -68,7 +68,7 @@ void show_student_info(void) {
 }
 
 void input_student_info(int mode) {
-    if (mode) {
+    if (mode==1) {
         fp = fopen("DataRecord.txt","w");
         printf("Can open file (overwrites)\n");
     }

@@ -2,7 +2,7 @@
 int main(void)
 {
     int i, offset, b[] = {10, 20, 30, 40};
-    int *bPtr = b;
+    int *bPtr = b[];
 
     printf("Array b printed with: \n", "Array Subscript notation \n");
     for (i=0; i<=3; i++)
